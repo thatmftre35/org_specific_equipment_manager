@@ -1,0 +1,2 @@
+# org_specific_equipment_manager
+org_specific_equipment_manager
